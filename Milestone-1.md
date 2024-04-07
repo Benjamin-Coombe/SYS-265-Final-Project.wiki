@@ -1,4 +1,4 @@
-# [[Create Redundant ADDS Server]]
+## [[Create Redundant ADDS Server]]
 
 ## [[Proper Routing]]
 
