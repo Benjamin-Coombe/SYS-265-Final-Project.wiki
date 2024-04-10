@@ -9,3 +9,5 @@
 
 ### Thoughts about UML and the creation of the network diagram
 Overall UML was not that difficult to figure out. Granted there are many things about it that I do not know how to do, or things that I've done that I don't understand well. If I were to create more diagrams I would prefer not to use UML to do it but if that is what is required I will.
+
+-B.C.
