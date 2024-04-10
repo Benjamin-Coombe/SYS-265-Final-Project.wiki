@@ -11,7 +11,7 @@ yada yada
 ### Centos
 yada yada
 ### Ubuntu
-yada yada
+[https://github.com/Benjamin-Coombe/SYS-265-Final-Project/blob/main/Network-Diagram%20code](The code used for Ubuntu configuration)
 ***
 ## Misc
 
