@@ -20,7 +20,12 @@
 2. Next once you see the command line type the command `nmtui` this will bring up an interface
 3. Navigate to edit connection then type in your desired configuration 
 ### Ubuntu
-[Base Code for Ubuntu Configuration](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/blob/main/Network-Diagram%20code)
+1. First login to your system, on the Champlain VM's the default username and password is `champuser` and `Ch@mpl@1n!22`
+2. Once logged in navigate to the `/etc/netplan` directory 
+3. If you do not see any files, you can create one. The name could be anything, but by convention, it should start with a number like 01- and end with .yaml. The beginning number sets the priority of the network configuration the highest priority is 00
+4. Enter this code and modify it to your needs. [Base Code for Ubuntu Configuration](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/blob/main/00-network-manager-all.yaml)
+5. Save and exit the file and restart your network
+
 ***
 ## Misc
 
