@@ -12,8 +12,8 @@ Welcome to the SYS-265-Final-Project wiki!
 |[[dhcp02-Final]]| 172.16.1.11| Secondary DHCP server for our network|
 |[[dc01-Final]]| 172.16.1.12| Primary Server core domain controller|
 |[[dc02-Final]]| 172.16.1.13| Secondary Server core domain controller|
+|[[mgmt01-Final]]| 172.16.1.14| Primary Server GUI domain administration|
 |[[util01-Final]]| 172.16.1.15| Centos Application server|
-|[[mgmt01-Final]]| 172.16.1.15| Primary Server GUI domain administration|
 |[[mgmt02-Final]]| 172.16.1.16| Secondary Server GUI domain administration|
 |[[dfs01-Final]]| 172.16.1.17| Primary Server core file server|
 |[[dfs02-Final]]| 172.16.1.18| Secondary Server core file server|
