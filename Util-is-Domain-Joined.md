@@ -6,6 +6,7 @@
 ![Screenshot 2024-04-11 120908](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/assets/113048498/8d0b8e67-2c04-4356-878c-e6e287f345bf)
 
 Also check your active directory users and computers to see if your systems hostname is there similar to this picture
+
 ![image](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/assets/113048498/02ea19a2-8635-48da-aad6-1dafdf5d9985)
 
 
