@@ -14,3 +14,5 @@ Also check your active directory users and computers to see if your systems host
 ## Issues encountered
 For whatever reason when trying to download realmd and its required packages I was getting this error `Could not retrieve mirrorlist http://mirrorlist.centos.org/?release=7&arch=x86_64&repo=os&infra=stock error was 14: curl#6 - "Could not resolve host: mirrorlist.centos.org; Unknown error"`
 I did research and from what I found the issue was based around networking, doing basic networking tests like pinging the default gateway, using hostnames to ping local systems and pinging and using `nslookup `against google's ip address and google.com presented no issue. I checked `/etc/resolv.conf` to see if our name servers were there and they were. I then eventually ran the command `yum repolist all` to see if the repositories were installed properly and that somehow fixed the issue.
+
+-B.C
