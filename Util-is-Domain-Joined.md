@@ -7,6 +7,7 @@
 
 Also check your active directory users and computers to see if your systems hostname is there similar to this picture
 
+
 ![image](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/assets/113048498/02ea19a2-8635-48da-aad6-1dafdf5d9985)
 
 
