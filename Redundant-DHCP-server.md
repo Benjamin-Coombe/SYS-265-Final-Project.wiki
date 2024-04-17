@@ -15,3 +15,4 @@
 
 6.Add DHCP rule to the firewall and reload it firewall-cmd --add-service=dhcp --permanent, firewall-cmd --reload
 
+- B.C M.M.
