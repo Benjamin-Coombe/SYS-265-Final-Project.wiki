@@ -4,7 +4,7 @@
 
 3.Paste the following config and save changes
 
-[dhcp01-final dhcpd.conf file](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/blob/main/dhcpd.conf)
+[dhcp01-final](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/blob/main/dhcpd.conf)
 
 4.Restart DHCPD: sudo systemctl restart dhcpd
 
