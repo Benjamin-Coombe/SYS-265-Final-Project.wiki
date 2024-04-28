@@ -11,7 +11,7 @@
 - Save and navigate back to the main sconfig page
 ---
 
-3. Select 1 for Domain/Workgroup
+3. Select 2 for Computer Name
 
 - Change the system's hostname to dc01-final. 
 
