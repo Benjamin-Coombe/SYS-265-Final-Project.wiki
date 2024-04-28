@@ -15,4 +15,14 @@
 
 2. ```sudo nano /etc/dhcp/dhcpd.conf```
 
-3. paste dhcpd.conf and save the file.
+3. paste [dhcpd.conf](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/blob/main/dhcp01-final/dhcpd.conf) and save the file.
+
+---
+
+1. ```systemctl restart dhcpd```
+
+2. ```sudo systemctl enable dhcpd```
+
+3. ```firewall-cmd --add-service=dhcp --permanent```
+
+4. ```firewall-cmd --reload```
