@@ -13,6 +13,14 @@
 
 3. Select 1 for Domain/Workgroup
 
-- Join final.local domain using final-adm credentials. This will prompt you to change the system's hostname. Change this to dc01-final. 
+- Change the system's hostname to dc01-final. 
 
 - Restart the VM.
+
+---
+
+1. ```powershell```
+
+2. ```Install-WindowsFeature AD-Domain-Services-IncludeMangementTools```
+
+3. ```Install-ADDSForest -DomainName sys265.local```
