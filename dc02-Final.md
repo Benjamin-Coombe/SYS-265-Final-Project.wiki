@@ -8,3 +8,13 @@
 
 - IP address is 172.16.1.13, subnet mask is 255.255.255.0, DHCP false, Default gateway 172.16.1.2, preferred DNS is 172.16.1.12. Alternate DNS is 127.0.0.1.
 
+- Save and navigate back to the main sconfig page
+---
+
+3. Select 1 for Domain/Workgroup
+
+- Join the final.local with final-adm credentials. This will prompt you to change the system's hostname. Change it to dc02-final. 
+
+- Restart the VM.
+
+---
