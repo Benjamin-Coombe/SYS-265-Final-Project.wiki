@@ -20,3 +20,13 @@
 ---
 
 ### Server Manager (mgmt01-final)
+
+1. Install ADDS Role on dc02-final
+
+- Promote to Domain Controller when prompted. Click "Add a domain controller to an existing domain"
+
+2. Navigate to Additional options and select dc01-final to replicate from.
+
+3. Navigate to Active Directory Users and Computers and verify dc02-final is a domain controller.
+
+
