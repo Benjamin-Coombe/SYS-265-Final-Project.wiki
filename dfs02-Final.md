@@ -8,7 +8,7 @@ Next select 2 and input DNS server address(172.16.1.12) and then input address f
 
 Then select 4 to return to the main menu and then select 1 to set the domain(final.local) -> enter the user(final.local\Administrator) and then enter your top secret password.
 
-When the computer asks if you want to change your computer's name become restarting, say yes and change the name to dfs2 -> then enter the user(sys265.local\Administrator)now you can restart the computer when prompted to.
+When the computer asks if you want to change your computer's name become restarting, say yes and change the name to dfs2 -> then enter the user(final.local\Administrator)now you can restart the computer when prompted to.
 
 Adding the server to server manager
 
