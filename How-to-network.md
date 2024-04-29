@@ -26,13 +26,4 @@
 4. Enter this code and modify it to your needs. [Base Code for Ubuntu Configuration](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/blob/main/00-network-manager-all.yaml)
 5. Save and exit the file and restart your network
 
-***
-## Misc
-
-### FreeBSD aka FW
-Yada yada
-
-### DHCP
-yada yada
-
 -B.C
