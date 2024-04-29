@@ -19,3 +19,6 @@
 16. “Systemctl restart network”
 17. “Systemctl status network” to see if it is running
 18. Then we add our records into our dns manager on mgmt1 and we are then connected to the internet
+
+## Domain Join Util
+[How to domain join Util](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/wiki/Util-is-Domain-Joined)
